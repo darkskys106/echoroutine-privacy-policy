@@ -68,19 +68,19 @@
 <div class="wrap">
   <div class="eyebrow">Privacy Policy</div>
   <h1>EchoRoutine</h1>
-  <div class="effective-date">Effective date: 7 November 2026 &middot; replaces the version dated 6 November 2026</div>
+  <div class="effective-date">Effective date: 29 November 2026 &middot; replaces the version dated 7 November 2026</div>
 
   <p>EchoRoutine ("the app") is a voice-guided routine, checklist and timer app for Android, for anyone who wants a spoken, hands-free daily schedule with workout timers and water, food, weight and sleep tracking; its clock also understands shift work, so a day can run past midnight. It is published by an independent developer (Kevin, <a href="https://github.com/darkskys106">github.com/darkskys106</a>). This policy explains what data the app handles, the few cases where anything leaves your phone, and how to contact the developer.</p>
 
   <h2>Summary</h2>
   <div class="summary-card">
-    <p><strong>Everything you enter is stored on your own device.</strong> The developer does not collect, receive, store or have access to any of it, and there are no accounts, no advertising and no tracking. Data leaves your phone only in the situations listed under <a href="#leaves">"When data leaves your phone"</a>: a barcode lookup you trigger, anonymous diagnostics from Google's barcode-scanning library, an AI request you set up with your own API key, backups you choose to make, and a problem report or suggestion you choose to email to the developer.</p>
+    <p><strong>Everything you enter is stored on your own device.</strong> The developer does not collect, receive, store or have access to any of it, and there are no accounts, no advertising and no tracking. Data leaves your phone only in the situations listed under <a href="#leaves">"When data leaves your phone"</a>: a barcode lookup you trigger, anonymous diagnostics from Google's barcode-scanning library, an AI request you set up with your own API key, your phone's own voice typing when you speak to the mic button, backups you choose to make, and a problem report or suggestion you choose to email to the developer.</p>
   </div>
 
   <h2>Data stored on your device</h2>
   <p>The app keeps the following in its private storage on your phone, where other apps cannot read it:</p>
   <ul>
-    <li>Your routines and routine profiles (the items, times, types and notes you create or import)</li>
+    <li>Your routines and routine profiles (the items, times, types and notes you create or import, and the reminders and one-day changes you add with the mic button or by typing)</li>
     <li>Checklist completion state for each day, which also drives the streak and "last 7 days" summaries</li>
     <li>Workout timer sets and rep records</li>
     <li>Food log entries, custom foods, nutrition targets and water intake</li>
@@ -102,7 +102,7 @@
   <p>EchoRoutine can turn a typed description of your week into a routine, in two ways:</p>
   <ul>
     <li><strong>Copy a prompt, paste the reply.</strong> The app shows you a prompt to copy into any AI chat app or website you already use, and you paste the reply back. The app itself sends nothing anywhere for this option.</li>
-    <li><strong>Connect your own API key.</strong> If you enter an API key for Anthropic (Claude), OpenAI (ChatGPT) or Google (Gemini) in Settings, the app sends your request, together with the app's instructions and your key, directly to that provider's API over HTTPS. Depending on what you ask for, the request contains the description or change you typed, your current routine (when you ask for a change to it), the name and brand of a food (when you ask for a macro estimate), or a one-line test message (when you save the key). Your key is stored only on your device and is sent only to the provider it belongs to — never to the developer. Those requests are governed by the provider's own policy: <a href="https://www.anthropic.com/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a>. You can change or remove the key at any time in Settings, which stops this feature until you add one again.</li>
+    <li><strong>Connect your own API key.</strong> If you enter an API key for Anthropic (Claude), OpenAI (ChatGPT) or Google (Gemini) in Settings, the app sends your request, together with the app's instructions and your key, directly to that provider's API over HTTPS. Depending on what you ask for, the request contains the description or change you typed or said to the mic, your current routine (when you ask for a change to it), the name and brand of a food (when you ask for a macro estimate), or a one-line test message (when you save the key). A change you say or type in the mic's change box is worked out on your phone; it is sent to your provider only if you tap <strong>Ask</strong> there, after the box shows what it sends and roughly how many tokens that uses. Your key is stored only on your device and is sent only to the provider it belongs to — never to the developer. Those requests are governed by the provider's own policy: <a href="https://www.anthropic.com/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a>. You can change or remove the key at any time in Settings, which stops this feature until you add one again.</li>
   </ul>
 
   <h3>4. Backups you set up</h3>
@@ -114,6 +114,9 @@
 
   <h3>5. Problem reports and suggestions (email)</h3>
   <p>Settings &rsaquo; About has <strong>Report a problem</strong> and <strong>Send a suggestion</strong> buttons. They open your own email app with a draft addressed to <a href="mailto:darkskys106@gmail.com">darkskys106@gmail.com</a>. The draft is pre-filled with the app version and build number, your Android version and your phone's make and model, because those are usually needed to understand a problem; you can edit or delete any of it before sending, and nothing is sent until you press Send in your email app. The app has no access to your email account or messages. Emails you send arrive in the developer's Gmail account (run by Google), are kept only to reply to you and to fix the problem, and are not shared with anyone else.</p>
+
+  <h3>6. The mic button (your phone's voice typing)</h3>
+  <p>The mic button on the Routine and R. Timer tabs lets you add a reminder or change your day by speaking. EchoRoutine does not record or listen to audio itself and has no microphone permission: the button opens your phone's own voice typing (for example Google's), which listens and hands the app only the words, and EchoRoutine asks it to work offline where your phone can. Depending on that service and your phone's settings, it may process what you say on the phone or on its provider's servers, under that service's own privacy terms (for Google's, see <a href="https://policies.google.com/privacy">Google's privacy policy</a>). The app turns the words into a reminder or a change on your phone, and you check it before anything is saved. EchoRoutine sends the words nowhere, except to your own AI provider if you tap <strong>Ask</strong>, as described in section 3.</p>
 
   <h2>Purchases</h2>
   <p>EchoRoutine is sold through Google Play, and the Settings screen offers optional tips as in-app purchases. Tips unlock nothing; they are a way to say thanks. Google processes every payment and holds your payment details; the developer never sees them and only receives aggregated sales reporting from Google. Google's handling of your purchase is described in <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
@@ -136,6 +139,7 @@
     <li>No analytics or usage tracking by the developer (the only diagnostics are the ML Kit ones described above)</li>
     <li>No selling of data and no sharing for marketing purposes</li>
     <li>No access to your contacts, location, microphone, call logs, email account, or files beyond the backup locations you pick (the report buttons only hand a draft to your email app)</li>
+    <li>No recording of your voice by the app: the mic button only gets the words back from your phone's voice typing (section 6 above)</li>
   </ul>
 
   <h2 id="choices">Your choices and deleting data</h2>
